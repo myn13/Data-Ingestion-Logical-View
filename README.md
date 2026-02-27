@@ -1,5 +1,3 @@
-# OpenStreetMap Walking Path Ingestor
-
 A Python-based utility to fetch high-fidelity walking path data (sidewalks, footways, and trails) from the OpenStreetMap (OSM) database using the Overpass API.
 
 ## 🚀 Features
